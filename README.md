@@ -89,11 +89,4 @@
 ### Volume Access Types
 ### Boot Volumes
 
-## 6. File Storage
-
-
-
-
-
-
-
+## 6. File
