@@ -85,5 +85,5 @@
 ## 5. Block Storage
 
 ### Block Volume
-### Volume Attachment Types
+### Volume Attachment
 
