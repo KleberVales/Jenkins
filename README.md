@@ -86,6 +86,5 @@
 
 ### Block Volume
 ### Volume Attachment Types
-### Volume Access Types
-
+### Volume Access
 
