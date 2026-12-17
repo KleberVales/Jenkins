@@ -69,5 +69,3 @@
 ### Images
 ### Scalling
 ### Oracle Cloud Agent
-### Remote
-
