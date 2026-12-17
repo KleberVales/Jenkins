@@ -61,5 +61,3 @@
 - Capture Filter
 
 ## 3. Compute
-
-### Introdutio
