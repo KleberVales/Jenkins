@@ -59,5 +59,3 @@
 - Inter-Region Latency
 - Virtual Test Access Points (VTAP)
 - Capture Filter
-
-## 3.
