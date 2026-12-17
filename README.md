@@ -57,4 +57,3 @@
 - Network Path Analyzer
 - Flow Logs
 - Inter-Region Latency
-- Virtual
