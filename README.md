@@ -68,4 +68,3 @@
 ### Data Persistence
 ### Images
 ### Scalling
-### Oracle
