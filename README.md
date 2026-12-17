@@ -66,4 +66,3 @@
 ### Shapes
 ### Compute Instance
 ### Data Persistence
-### Images
