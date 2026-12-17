@@ -62,5 +62,4 @@
 
 ## 3. Compute
 
-### Introdution
-### Shapes
+### Introdutio
