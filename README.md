@@ -41,4 +41,4 @@
 **Network Load Balancer**  
 **Web Application Acceleration**
 
-### DNS Manage
+### DNS Man
