@@ -42,5 +42,3 @@
 **Web Application Acceleration**
 
 ### DNS Management
-
-**I
