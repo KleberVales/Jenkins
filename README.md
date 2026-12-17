@@ -82,7 +82,7 @@
 ### Object Storage Logging
 ### Security
 
-## 5. Block Storage
+## 5. Block
 
 
 
