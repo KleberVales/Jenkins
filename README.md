@@ -67,4 +67,3 @@
 ### Compute Instance
 ### Data Persistence
 ### Images
-### Scalling
