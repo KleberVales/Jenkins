@@ -40,5 +40,3 @@
 **Private Load Balancer**  
 **Network Load Balancer**  
 **Web Application Acceleration**
-
-### DNS
