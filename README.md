@@ -45,5 +45,4 @@
 
 **Introdution**  
 **Zones**  
-**Private Views**  
-**HTTP
+**Private Views** 
