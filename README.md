@@ -70,5 +70,4 @@
 ### Scalling
 ### Oracle Cloud Agent
 ### Remote management and access
-### Infrastructure
 
