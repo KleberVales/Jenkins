@@ -78,4 +78,4 @@
 ### Object
 ### Bucket
 ### Object Storage Tiers
-### Multipart Uploads
+### Multipart
