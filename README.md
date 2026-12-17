@@ -44,4 +44,4 @@
 ### DNS Management
 
 **Introdution**  
-**Zones
+**Zon
