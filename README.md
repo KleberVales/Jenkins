@@ -38,4 +38,4 @@
 **Fundamental concepts**  
 **Public Load Balancer**  
 **Private Load Balancer**  
-**Network Load B
+**Network Lo
