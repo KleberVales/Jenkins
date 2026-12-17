@@ -46,5 +46,4 @@
 **Introdution**  
 **Zones**  
 **Private Views**  
-**HTTP redirects**  
-**Traffic
+**HTTP redirects** 
