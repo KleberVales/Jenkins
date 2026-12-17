@@ -73,6 +73,3 @@
 ### Infrastructure Maintenance
 
 ## 4. Object Storage
-
-### Introdution
-
