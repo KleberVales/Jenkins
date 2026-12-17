@@ -77,4 +77,4 @@
 ### Introdution
 ### Object
 ### Bucket
-### Object Storage Tiers
+### Object Storage
