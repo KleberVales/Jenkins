@@ -37,4 +37,4 @@
 **Introdution**  
 **Fundamental concepts**  
 **Public Load Balancer**  
-**Private
+**Priva
