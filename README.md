@@ -36,4 +36,4 @@
 
 **Introdution**  
 **Fundamental concepts**  
-**Public Load Bala
+**Public Load Ba
