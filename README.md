@@ -33,5 +33,3 @@
 **VCN to On-Premises** 
 
 ### Load Balancer
-
-**In
