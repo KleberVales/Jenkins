@@ -32,4 +32,4 @@
 **VCN to VCN**  
 **VCN to On-Premises** 
 
-### Load Bala
+### Load Ba
