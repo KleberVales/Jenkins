@@ -29,4 +29,3 @@
 ### Connectivity
 
 **Introdution**  
-**VC
