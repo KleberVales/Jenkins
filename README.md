@@ -26,4 +26,4 @@
 **BYOIP**  
 **Public IP Pools**
 
-### Connectiv
+### Connec
