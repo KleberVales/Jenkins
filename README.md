@@ -22,4 +22,3 @@
 
 **VNIC**  
 **Public IP Address**  
-**
