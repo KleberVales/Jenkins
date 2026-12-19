@@ -27,5 +27,3 @@
 **Public IP Pools**
 
 ### Connectivity
-
-**Int
