@@ -24,4 +24,4 @@
 **Public IP Address**  
 **Private IP address**  
 **BYOIP**  
-**Public IP P
+**Public
