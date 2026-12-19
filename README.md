@@ -28,4 +28,4 @@
 
 ### Connectivity
 
-**Introdu
+**Intro
