@@ -23,4 +23,3 @@
 **VNIC**  
 **Public IP Address**  
 **Private IP address**  
-**BYO
