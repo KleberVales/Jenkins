@@ -22,4 +22,4 @@
 
 **VNIC**  
 **Public IP Address**  
-**Pri
+**P
