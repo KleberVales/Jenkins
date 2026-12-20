@@ -15,4 +15,4 @@
 **CIDR Blocks**  
 **Subnets**  
 **Route Tables**  
-**Gatew
+**Gat
