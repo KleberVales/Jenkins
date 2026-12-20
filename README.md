@@ -20,5 +20,4 @@
 
 ### IP Management
 
-**VNIC**  
-**Pu
+**VNIC** 
