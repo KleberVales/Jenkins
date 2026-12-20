@@ -14,4 +14,3 @@
 ### Virtual Cloud Network
 **CIDR Blocks**  
 **Subnets**  
-**Rout
