@@ -11,5 +11,4 @@
 
 ## 2. Networking
 
-### Virtual Cloud Network
-**CI
+### Virtual Cloud Networ
