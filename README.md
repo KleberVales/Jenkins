@@ -18,4 +18,4 @@
 **Gateway**  
 **Security**  
 
-### IP Management
+### IP Manageme
