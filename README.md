@@ -20,4 +20,4 @@
 
 ### IP Management
 
-**VNIC** 
+**VNI
