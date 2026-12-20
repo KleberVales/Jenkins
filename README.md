@@ -17,5 +17,3 @@
 **Route Tables**  
 **Gateway**  
 **Security**  
-
-### IP 
