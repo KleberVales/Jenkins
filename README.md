@@ -2,4 +2,4 @@
 
 ## 1. Identity and Access Management 
 
-### Introd
+### Intr
