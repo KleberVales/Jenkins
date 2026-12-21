@@ -1,3 +1,3 @@
 # Review
 
-## 1. Identity and
+## 1. Identity
