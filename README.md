@@ -8,5 +8,3 @@
 ### Identity Domains
 ### Default Domain
 ### Administrator Role
-
-## 2.
