@@ -9,4 +9,4 @@
 ### Default Domain
 ### Administrator Role
 
-## 2. Networki
+## 2. Networ
