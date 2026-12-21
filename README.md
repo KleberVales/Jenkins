@@ -10,5 +10,3 @@
 ### Administrator Role
 
 ## 2. Networking
-
-### Vir
