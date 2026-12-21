@@ -3,4 +3,4 @@
 ## 1. Identity and Access Management 
 
 ### Introduction
-### Compar
+### Comp
